@@ -8,5 +8,3 @@ def is_leap(year):
     elif(year%4==0):
         leap=True
     
-    return leap
-
