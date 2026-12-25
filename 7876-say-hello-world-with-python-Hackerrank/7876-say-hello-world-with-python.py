@@ -1,5 +1,6 @@
 if __name__ == '__main__':
-    print("")
+    print("Hello, World!")
+
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
