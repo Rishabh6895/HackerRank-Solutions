@@ -41,7 +41,7 @@ The function must return a Boolean value (True/False).  Output is handled by the
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T12:34:47.047Z  
+**Submitted:** 2026-12-25T12:34:50.588Z  
 
 ```py
 def is_leap(year):
@@ -54,8 +54,6 @@ def is_leap(year):
     elif(year%4==0):
         leap=True
     
-    return leap
-
 
 ```
 
