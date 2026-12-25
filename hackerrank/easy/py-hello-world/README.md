@@ -39,12 +39,11 @@ Print `Hello, World!` to stdout.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T12:29:44.547Z  
+**Submitted:** 2026-12-25T12:31:26.549Z  
 
 ```py
 if __name__ == '__main__':
-    print("")
-
+    print("Hello, World!")
 ```
 
 ---
