@@ -38,7 +38,7 @@ Print the list of integers from $1$ through $n$ as a string, without spaces.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T04:43:56.947Z  
+**Submitted:** 2026-12-28T08:21:17.167Z  
 
 ```py
 if __name__ == '__main__':
