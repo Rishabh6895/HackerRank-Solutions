@@ -63,14 +63,17 @@ The one line contains a string consisting of space separated words.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T12:12:00.226Z  
+**Submitted:** 2026-12-31T12:12:07.127Z  
 
 ```py
 def split_and_join(line):
     jn = "-".join(line.split())
     return jn
 
-
+if __name__ == '__main__':
+    line = input()
+    result = split_and_join(line)
+    print(result)
 ```
 
 ---
