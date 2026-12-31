@@ -36,22 +36,15 @@ The length of the first and last names are each &le; $10$.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T11:54:52.309Z  
+**Submitted:** 2026-12-31T11:54:56.805Z  
 
 ```py
-#
-# Complete the 'print_full_name' function below.
-#
-# The function is expected to return a STRING.
-# The function accepts following parameters:
-#  1. STRING first
-#  2. STRING last
-#
-
-def print_full_name(first, last):
     print(f"Hello {first} {last}! You just delved into python.")
 
-
+if __name__ == '__main__':
+    first_name = input()
+    last_name = input()
+    print_full_name(first_name, last_name)
 ```
 
 ---
